@@ -1,0 +1,3 @@
+/home/mikkanen/SwDevelopment/HelloWorld/build/CMakeFiles/HelloWorld.dir
+/home/mikkanen/SwDevelopment/HelloWorld/build/CMakeFiles/edit_cache.dir
+/home/mikkanen/SwDevelopment/HelloWorld/build/CMakeFiles/rebuild_cache.dir
